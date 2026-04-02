@@ -30,3 +30,6 @@ This repository is a community-driven collaborative novel seed. Contributors pro
 - Use the `lore/` files (`characters.md`, `world.md`, `timeline.md`) to keep worldbuilding consistent.
 
 Please also continue to refer to [CONTRIBUTING.md](CONTRIBUTING.md) for exact branch rules.
+
+
+Happy Story writting!!!
